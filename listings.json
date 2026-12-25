@@ -417,21 +417,5 @@
       "photos/gal-bhp-r-031-8.jpg",
       "photos/gal-bhp-r-031-9.jpg"
     ]
-  },
-  {
-    "area": "Al Reem Island, Abu Dhabi",
-    "beds": "1BR",
-    "bedsFilter": "1",
-    "code": "BHP-S-076",
-    "price": "AED 1,600,000",
-    "features": [
-      "829 sq ft",
-      "Sea view",
-      "Rented at AED 92,000/year"
-    ],
-    "photo": "",
-    "title": "Azure Tower, Al Reem Island",
-    "sale": true,
-    "gallery": []
   }
 ]
