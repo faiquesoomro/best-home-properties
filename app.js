@@ -57,7 +57,7 @@ function openModal(code) {
   if (!l) return;
   const imgs = [l.photo].concat(l.gallery || []).filter(Boolean);
   const photoBox = document.getElementById("modalPhoto");
-  photoBox.innerHTML = '<img id="modalMainImg" src="' + imgs[0] + '" alt="' + l.title + '">';
+  photoBox.innerHTML = imgs.length ? '<img id="modalMainImg" src="' + imgs[0] + '" alt="' + l.title + '">' : '<div class="photo-fallback"><div class="big">' + l.beds + '</div><div class="sub">Photos on request via WhatsApp</div></div>';
   const thumbs = document.getElementById("modalThumbs");
   if (imgs.length > 1) {
     thumbs.style.display = "flex";
